@@ -1,0 +1,6 @@
+flask
+opencv-python-headless
+smbus2
+lgpio
+adafruit-circuitpython-bme280
+adafruit-blinka
